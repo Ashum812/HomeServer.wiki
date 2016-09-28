@@ -1,9 +1,10 @@
 Welcome to the HomeServer wiki!
 
 Have a look at what this project is
-Desktop view:
+<br>
+Desktop view:&nbsp; 
 ![Desktop-Home](https://goo.gl/photos/qUgGVGhWAbu5EAZv5)
-
-Mobile view:
+<hr>
+Mobile view:&nbsp;
 ![Mobile-Home](https://goo.gl/photos/cpssSwL3hdg6RFReA)
-
+<hr>
